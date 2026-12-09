@@ -1,6 +1,6 @@
 ## Deepware Scanner (CLI)
 
-This repository contains the command-line deepfake scanner tool with the pre-trained models that are currently used at [deepware.ai](https://deepware.ai).
+This repository contains a command-line deepfake scanner with pre-trained models that have a training data cutoff of 2021.
 
 To get an in-depth review about the scanner and the training process please refer to [deepware.md](deepware.md). Here we will discuss the usage of the command-line scanner.
 
